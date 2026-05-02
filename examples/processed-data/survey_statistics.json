@@ -1,0 +1,14 @@
+{
+  "total_surveys": 3,
+  "avg_satisfaction": 3.67,
+  "sentiment_distribution": {
+    "5": 1,
+    "4": 1,
+    "2": 1
+  },
+  "top_issues": {
+    "Packaging": 1,
+    "Documentation": 1,
+    "Delivery": 1
+  }
+}

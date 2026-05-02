@@ -1,0 +1,20 @@
+{
+  "audio_key": "raw-data/calls/call_001.wav",
+  "transcript": "Customer reported a charging issue and asked whether the accessory could be replaced under warranty. The support agent confirmed the replacement process and shipping timeline.",
+  "sentiment": "NEUTRAL",
+  "sentiment_scores": {
+    "Positive": 0.19,
+    "Negative": 0.18,
+    "Neutral": 0.61,
+    "Mixed": 0.02
+  },
+  "key_phrases": [
+    {"Text": "charging issue", "Score": 0.97},
+    {"Text": "replacement process", "Score": 0.95},
+    {"Text": "shipping timeline", "Score": 0.93}
+  ],
+  "speakers": [
+    {"speaker": "spk_0", "segment": "Customer reported a charging issue"},
+    {"speaker": "spk_1", "segment": "The support agent confirmed the replacement process"}
+  ]
+}

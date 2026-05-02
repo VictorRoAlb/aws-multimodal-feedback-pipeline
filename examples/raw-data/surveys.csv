@@ -1,0 +1,4 @@
+customer_id,survey_date,overall_satisfaction,product_rating,service_rating,improvement_area,comments
+C-1024,2026-04-11,Very Satisfied,5,4,Packaging,"Packaging was strong, but the accessory set could be improved."
+C-2037,2026-04-13,Satisfied,4,5,Documentation,"The product worked well, although the setup guide could be clearer."
+C-3110,2026-04-16,Dissatisfied,2,3,Delivery,"The item arrived late and the first impression suffered because of that."

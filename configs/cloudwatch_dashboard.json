@@ -1,0 +1,36 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Text review quality score",
+        "region": "us-east-1",
+        "period": 86400,
+        "stat": "Average",
+        "metrics": [
+          ["CustomerFeedback/TextQuality", "QualityScore", "Source", "TextReviews"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Glue ruleset pass rate",
+        "region": "us-east-1",
+        "period": 86400,
+        "stat": "Average",
+        "metrics": [
+          ["CustomerFeedback/DataQuality", "RulesetPassRate", "Ruleset", "customer_reviews_ruleset"]
+        ]
+      }
+    }
+  ]
+}

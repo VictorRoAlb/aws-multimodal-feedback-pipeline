@@ -1,0 +1,19 @@
+{
+  "original_text": "The product quality is excellent and the packaging looked premium, but the charging cable stopped working after a week.",
+  "entities": [
+    {"Text": "product quality", "Type": "OTHER", "Score": 0.98},
+    {"Text": "packaging", "Type": "OTHER", "Score": 0.97},
+    {"Text": "charging cable", "Type": "OTHER", "Score": 0.96}
+  ],
+  "sentiment": "MIXED",
+  "sentiment_scores": {
+    "Positive": 0.63,
+    "Negative": 0.27,
+    "Neutral": 0.09,
+    "Mixed": 0.01
+  },
+  "key_phrases": [
+    {"Text": "product quality", "Score": 0.99},
+    {"Text": "charging cable", "Score": 0.98}
+  ]
+}

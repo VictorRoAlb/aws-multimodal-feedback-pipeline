@@ -1,0 +1,13 @@
+{
+  "image_key": "raw-data/product-images/P-445_packaging.jpg",
+  "extracted_text": "Warranty included\nUSB-C cable\nQuick start guide",
+  "labels": [
+    {"Name": "Electronics", "Confidence": 97.2},
+    {"Name": "Packaging", "Confidence": 95.8},
+    {"Name": "Label", "Confidence": 92.6}
+  ],
+  "detected_text": [
+    {"DetectedText": "Warranty included", "Confidence": 98.1},
+    {"DetectedText": "Quick start guide", "Confidence": 97.5}
+  ]
+}

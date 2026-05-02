@@ -1,0 +1,30 @@
+{
+  "primary_model": "anthropic.claude-3-sonnet",
+  "fallback_models": [
+    "anthropic.claude-3-haiku",
+    "amazon.titan-text-express-v1"
+  ],
+  "model_scores": [
+    {
+      "model_id": "anthropic.claude-3-sonnet",
+      "latency": 1320.0,
+      "similarity_score": 0.91,
+      "latency_score": 0.34,
+      "overall_score": 0.739
+    },
+    {
+      "model_id": "anthropic.claude-3-haiku",
+      "latency": 780.0,
+      "similarity_score": 0.83,
+      "latency_score": 0.61,
+      "overall_score": 0.764
+    },
+    {
+      "model_id": "amazon.titan-text-express-v1",
+      "latency": 650.0,
+      "similarity_score": 0.77,
+      "latency_score": 0.68,
+      "overall_score": 0.743
+    }
+  ]
+}
