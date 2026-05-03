@@ -2,7 +2,7 @@
 
 End-to-end customer feedback pipeline for validating, enriching and formatting multimodal business signals for foundation-model analysis on AWS.
 
-This project was built around an AWS Generative AI Developer capstone-style exercise and turns the full prompt into a clean, reviewable implementation blueprint. The final workflow combines the services that fit the problem best:
+I built this project around an AWS Generative AI Developer capstone-style exercise and turned the full prompt into a clean, reviewable implementation blueprint. The final workflow combines the services that fit the problem best:
 
 - AWS Glue Data Quality for structured checks;
 - AWS Lambda for event-driven orchestration and custom validation;
@@ -15,7 +15,7 @@ This project was built around an AWS Generative AI Developer capstone-style exer
 
 Customer feedback rarely arrives in a single clean format. Reviews, product images, support calls and survey tables all carry signal, but each source needs a different preparation step before it can be used effectively by a foundation model.
 
-This repository organizes that workflow into four layers:
+I organize that workflow into four layers:
 
 1. `Validation`
 2. `Multimodal processing`
@@ -99,7 +99,7 @@ This repository organizes that workflow into four layers:
 
 ## Included code
 
-The repository includes deployment-oriented Python components for:
+I include deployment-oriented Python components for:
 
 - Glue ruleset definition;
 - Lambda validation and enrichment functions;
@@ -141,7 +141,7 @@ python src/demo/generate_portfolio_figures.py
 
 ## Cost and deployment note
 
-The handlers, ruleset definitions and dashboard configuration are structured so the project can be deployed service by service. For portfolio purposes, the repository keeps the architecture, Python components and example artifacts together without requiring live AWS resources to stay active.
+I structured the handlers, ruleset definitions and dashboard configuration so the project can be deployed service by service. In the public repo I keep the architecture, Python components and example artifacts together without requiring live AWS resources to stay active.
 
 ## Data note
 
